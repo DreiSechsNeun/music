@@ -13,3 +13,4 @@
 r1:title = mikste.png
 r1:name = MirIstKeinSongtitelEingefallen
 r1:time = 20:15;17.12.2026
+r1:youtube = https://youtu.be/Hoiw715lyGE?si=nS7KM09kVL0XB16U
