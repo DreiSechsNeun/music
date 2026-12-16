@@ -10,8 +10,6 @@
 2:spotify = blank
 2:youtube = https://youtu.be/6HGXg1vX8gw?si=8kbauqbAF-fuQLaX
 
-3:title = mikste.png
-3:name = MirIstKeinSongtitelEingefallen
-3:download = blank
-3:spotify = blank
-3:youtube = https://youtu.be/Hoiw715lyGE?si=xre_1YRsKskgjugH
+r1:title = mikste.png
+r1:name = MirIstKeinSongtitelEingefallen
+r1:time = 20:15;17.12.2026
