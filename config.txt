@@ -3,3 +3,15 @@
 1:download = blank
 1:spotify = blank
 1:youtube = https://youtu.be/PbgU1uhhRXg?si=mLEuiQjEcPrCd4Xq
+
+2:title = club.png
+2:name = Clubgeschichtchen
+2:download = blank
+2:spotify = blank
+2:youtube = https://youtu.be/6HGXg1vX8gw?si=8kbauqbAF-fuQLaX
+
+3:title = mikste.png
+3:name = MirIstKeinSongtitelEingefallen
+3:download = blank
+3:spotify = blank
+3:youtube = https://youtu.be/Hoiw715lyGE?si=xre_1YRsKskgjugH
